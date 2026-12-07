@@ -4,6 +4,7 @@ Writes the one-line entry (LINE) to entry.txt in the output dir.
 """
 import os
 
+# The entry line: exactly one line, 101 chars, under the 140-char limit.
 LINE = "If it breaks, Monday-me will handle it — after two days of rest he'll basically be a senior engineer."
 
 
